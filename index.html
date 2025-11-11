@@ -1,0 +1,248 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="apple-mobile-web-app-title" content="CodePen">
+
+<title> 𝕸𝖚𝖘𝖎𝖈 𝕮𝖍𝖔𝖎𝖈𝖊𝖘</title>
+<style>
+
+/* */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	overflow: hidden;
+	font-family: Arial, sans-serif;
+}
+
+.title-autumn {
+	font-family: "Permanent Marker", cursive;
+	text-align: center;
+	margin-top: 60px;
+	font-size: 6rem;
+	color: rgb(255, 196, 0);
+	letter-spacing: 2px;
+	text-shadow: 5px 5px 10px rgb(0, 0, 0);
+}
+
+.title-winter {
+	font-family: "Permanent Marker", cursive;
+	text-align: center;
+	margin-top: 60px;
+	font-size: 6rem;
+	color: lightskyblue;
+	letter-spacing: 2px;
+	text-shadow: 5px 5px 10px rgb(0, 0, 0);
+}
+
+.container {
+	display: flex;
+	flex-wrap: nowrap;
+	width: 200%; /*  */
+	height: 100vh;
+	transform: translateX(0); /*  */
+	animation: slide 20s linear forwards;
+	overflow: hidden; /*  */
+}
+
+.fall,
+.winter {
+	flex: 1; /*  */
+	height: 100vh;
+	position: relative;
+	background-position: center; /*  */
+	background-repeat: no-repeat; /*   */
+}
+
+.fall {
+	background-image: url("https://xatimg.com/image/yQj7px4otho5.jpg");
+}
+
+.winter {
+	background-image: url("https://xatimg.com/image/lrUN94ort5eW.jpg");
+}
+
+/*  */
+.rain {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+}
+
+.rain::after {
+	content: "";
+	position: absolute;
+	top: -200%;
+	width: 1px;
+	height: 200%;
+	background: rgba(255, 255, 255, 0.5);
+	animation: rain 0.5s linear infinite;
+}
+
+/*  */
+.snow {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+}
+
+.snow::after {
+	content: "";
+	position: absolute;
+	top: -200%;
+	width: 5px;
+	height: 5px;
+	background: white;
+	border-radius: 50%;
+	animation: snow 1s linear infinite;
+}
+
+/*  */
+@keyframes slide {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+/*  */
+@keyframes rain {
+	to {
+		top: 100%;
+	}
+}
+
+/*  */
+@keyframes snow {
+	to {
+		top: 100%;
+		transform: translateX(-20px) rotate(45deg);
+	}
+}
+
+.rain-drop {
+	position: absolute;
+	top: -20px; /*  */
+	width: 1px; /*  */
+	height: 10px; /*  */
+	background: rgba(169, 212, 252, 0.7); /*  */
+	animation: rain-fall 1.5s linear infinite; /*  */
+}
+
+.snow-flake {
+	position: absolute;
+	top: -10px;
+	width: 5px;
+	height: 5px;
+	background: white;
+	border-radius: 50%;
+	animation: snow-fall 5s linear infinite;
+}
+
+@keyframes rain-fall {
+	0% {
+		top: -20px; /* Startpunt iets boven het scherm */
+	}
+	100% {
+		top: 100%; /* Eindpunt onderaan */
+	}
+}
+
+@keyframes snow-fall {
+	to {
+		top: 100%;
+		transform: translateX(20px);
+	}
+}
+
+/*  */
+@media (max-width: 768px) {
+	.container {
+		width: 200%; /*  */
+		height: 100%;
+	}
+
+	.fall,
+	.winter {
+		width: 100%; /* Breedte 100% van het scherm */
+		height: 100vh; /* Hoogte 50% van het scherm */
+	}
+	.title-autumn,
+	.title-winter {
+		font-size: 40px;
+	}
+}
+</style>
+
+  <script>
+  window.console = window.console || function(t) {};
+</script>
+
+  
+  
+</head>
+
+<body translate="no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;display=swap" rel="stylesheet">
+
+<div class="container">
+	<div class="fall">
+		<div class="rain">
+			<h1 class="title- title-autumn"> Goodbye Autumn</h1>
+		</div>
+	<div class="rain-drop" style="left: 7.81268vw; animation-duration: 2.93652s; animation-delay: 3.85959s;"></div><div class="rain-drop" style="left: 0.470384vw; animation-duration: 3.63794s; animation-delay: 3.32483s;"></div><div class="rain-drop" style="left: 21.126vw; animation-duration: 3.767s; animation-delay: 2.40056s;"></div><div class="rain-drop" style="left: 83.6982vw; animation-duration: 3.93534s; animation-delay: 0.588374s;"></div><div class="rain-drop" style="left: 50.6355vw; animation-duration: 2.12691s; animation-delay: 4.46977s;"></div><div class="rain-drop" style="left: 5.44944vw; animation-duration: 2.83559s; animation-delay: 4.8371s;"></div><div class="rain-drop" style="left: 84.954vw; animation-duration: 3.17367s; animation-delay: 0.0392492s;"></div><div class="rain-drop" style="left: 0.683827vw; animation-duration: 2.51472s; animation-delay: 2.60886s;"></div><div class="rain-drop" style="left: 29.2184vw; animation-duration: 2.33379s; animation-delay: 3.32333s;"></div><div class="rain-drop" style="left: 21.0059vw; animation-duration: 2.87498s; animation-delay: 3.81933s;"></div><div class="rain-drop" style="left: 81.3991vw; animation-duration: 3.58838s; animation-delay: 0.80451s;"></div><div class="rain-drop" style="left: 99.6534vw; animation-duration: 3.29329s; animation-delay: 4.86241s;"></div><div class="rain-drop" style="left: 33.9292vw; animation-duration: 3.18068s; animation-delay: 2.2448s;"></div><div class="rain-drop" style="left: 71.7167vw; animation-duration: 3.9046s; animation-delay: 0.166255s;"></div><div class="rain-drop" style="left: 69.0235vw; animation-duration: 3.80542s; animation-delay: 1.9454s;"></div><div class="rain-drop" style="left: 39.2909vw; animation-duration: 2.60479s; animation-delay: 0.528823s;"></div><div class="rain-drop" style="left: 47.2665vw; animation-duration: 3.03959s; animation-delay: 0.842571s;"></div><div class="rain-drop" style="left: 91.3086vw; animation-duration: 3.57682s; animation-delay: 3.00296s;"></div><div class="rain-drop" style="left: 19.404vw; animation-duration: 3.38191s; animation-delay: 4.51211s;"></div><div class="rain-drop" style="left: 98.0675vw; animation-duration: 2.08154s; animation-delay: 1.06903s;"></div><div class="rain-drop" style="left: 72.2115vw; animation-duration: 2.88258s; animation-delay: 3.55217s;"></div><div class="rain-drop" style="left: 98.9573vw; animation-duration: 3.51667s; animation-delay: 3.28702s;"></div><div class="rain-drop" style="left: 1.72231vw; animation-duration: 2.15947s; animation-delay: 0.616372s;"></div><div class="rain-drop" style="left: 9.2424vw; animation-duration: 2.09094s; animation-delay: 0.843644s;"></div><div class="rain-drop" style="left: 71.7059vw; animation-duration: 2.50086s; animation-delay: 2.29995s;"></div><div class="rain-drop" style="left: 54.7236vw; animation-duration: 3.86573s; animation-delay: 0.239187s;"></div><div class="rain-drop" style="left: 76.7476vw; animation-duration: 3.24267s; animation-delay: 0.495973s;"></div><div class="rain-drop" style="left: 75.094vw; animation-duration: 3.11144s; animation-delay: 1.52645s;"></div><div class="rain-drop" style="left: 80.431vw; animation-duration: 2.57992s; animation-delay: 4.70509s;"></div><div class="rain-drop" style="left: 82.7619vw; animation-duration: 3.27673s; animation-delay: 3.61874s;"></div><div class="rain-drop" style="left: 76.419vw; animation-duration: 3.27248s; animation-delay: 0.483272s;"></div><div class="rain-drop" style="left: 89.7608vw; animation-duration: 2.09263s; animation-delay: 1.19146s;"></div><div class="rain-drop" style="left: 5.06846vw; animation-duration: 3.83123s; animation-delay: 4.95926s;"></div><div class="rain-drop" style="left: 33.8992vw; animation-duration: 3.03667s; animation-delay: 2.47164s;"></div><div class="rain-drop" style="left: 56.0631vw; animation-duration: 3.45495s; animation-delay: 0.505923s;"></div><div class="rain-drop" style="left: 51.4228vw; animation-duration: 2.12022s; animation-delay: 3.38541s;"></div><div class="rain-drop" style="left: 33.19vw; animation-duration: 2.72932s; animation-delay: 0.988268s;"></div><div class="rain-drop" style="left: 68.5591vw; animation-duration: 3.63084s; animation-delay: 3.75682s;"></div><div class="rain-drop" style="left: 87.9973vw; animation-duration: 2.47901s; animation-delay: 2.25497s;"></div><div class="rain-drop" style="left: 18.8991vw; animation-duration: 2.01613s; animation-delay: 3.05495s;"></div><div class="rain-drop" style="left: 30.9281vw; animation-duration: 2.64746s; animation-delay: 2.31647s;"></div><div class="rain-drop" style="left: 27.27vw; animation-duration: 3.7112s; animation-delay: 2.85188s;"></div><div class="rain-drop" style="left: 81.7504vw; animation-duration: 3.46358s; animation-delay: 0.837586s;"></div><div class="rain-drop" style="left: 33.9278vw; animation-duration: 2.5799s; animation-delay: 4.77511s;"></div><div class="rain-drop" style="left: 61.0641vw; animation-duration: 3.22405s; animation-delay: 3.86196s;"></div><div class="rain-drop" style="left: 53.6429vw; animation-duration: 3.60491s; animation-delay: 0.0774302s;"></div><div class="rain-drop" style="left: 37.9765vw; animation-duration: 3.16624s; animation-delay: 0.133642s;"></div><div class="rain-drop" style="left: 74.5151vw; animation-duration: 3.87309s; animation-delay: 0.0437643s;"></div><div class="rain-drop" style="left: 57.3716vw; animation-duration: 3.17298s; animation-delay: 4.04598s;"></div><div class="rain-drop" style="left: 38.6128vw; animation-duration: 2.3227s; animation-delay: 3.29287s;"></div><div class="rain-drop" style="left: 53.8702vw; animation-duration: 3.66379s; animation-delay: 3.0805s;"></div><div class="rain-drop" style="left: 83.1143vw; animation-duration: 3.89848s; animation-delay: 4.75776s;"></div><div class="rain-drop" style="left: 6.46743vw; animation-duration: 3.25141s; animation-delay: 3.60114s;"></div><div class="rain-drop" style="left: 88.6832vw; animation-duration: 2.009s; animation-delay: 0.295365s;"></div><div class="rain-drop" style="left: 87.1183vw; animation-duration: 2.39933s; animation-delay: 2.31139s;"></div><div class="rain-drop" style="left: 83.7414vw; animation-duration: 2.87175s; animation-delay: 4.50985s;"></div><div class="rain-drop" style="left: 25.9518vw; animation-duration: 3.16448s; animation-delay: 1.8054s;"></div><div class="rain-drop" style="left: 89.1796vw; animation-duration: 3.12082s; animation-delay: 2.93434s;"></div><div class="rain-drop" style="left: 40.9293vw; animation-duration: 3.43509s; animation-delay: 3.24722s;"></div><div class="rain-drop" style="left: 89.6602vw; animation-duration: 2.73745s; animation-delay: 4.48109s;"></div><div class="rain-drop" style="left: 59.681vw; animation-duration: 2.22914s; animation-delay: 4.91034s;"></div><div class="rain-drop" style="left: 43.7146vw; animation-duration: 2.40216s; animation-delay: 0.570299s;"></div><div class="rain-drop" style="left: 94.8549vw; animation-duration: 3.53134s; animation-delay: 3.15765s;"></div><div class="rain-drop" style="left: 19.3447vw; animation-duration: 2.68103s; animation-delay: 4.49849s;"></div><div class="rain-drop" style="left: 61.853vw; animation-duration: 3.17852s; animation-delay: 4.03009s;"></div><div class="rain-drop" style="left: 24.5843vw; animation-duration: 2.68055s; animation-delay: 4.3036s;"></div><div class="rain-drop" style="left: 18.3399vw; animation-duration: 2.52886s; animation-delay: 1.74016s;"></div><div class="rain-drop" style="left: 39.1527vw; animation-duration: 3.93413s; animation-delay: 3.37075s;"></div><div class="rain-drop" style="left: 15.9351vw; animation-duration: 2.29252s; animation-delay: 1.12272s;"></div><div class="rain-drop" style="left: 62.68vw; animation-duration: 2.45432s; animation-delay: 1.24459s;"></div><div class="rain-drop" style="left: 30.107vw; animation-duration: 3.49949s; animation-delay: 0.578186s;"></div><div class="rain-drop" style="left: 8.70779vw; animation-duration: 3.65317s; animation-delay: 2.54184s;"></div><div class="rain-drop" style="left: 98.7891vw; animation-duration: 3.32317s; animation-delay: 4.10262s;"></div><div class="rain-drop" style="left: 47.4758vw; animation-duration: 3.3662s; animation-delay: 4.96164s;"></div><div class="rain-drop" style="left: 1.69695vw; animation-duration: 2.29949s; animation-delay: 4.95753s;"></div><div class="rain-drop" style="left: 18.5118vw; animation-duration: 2.62174s; animation-delay: 3.0293s;"></div><div class="rain-drop" style="left: 38.7377vw; animation-duration: 2.26339s; animation-delay: 0.546339s;"></div><div class="rain-drop" style="left: 64.0744vw; animation-duration: 3.29936s; animation-delay: 3.06035s;"></div><div class="rain-drop" style="left: 76.0453vw; animation-duration: 3.14399s; animation-delay: 3.4468s;"></div><div class="rain-drop" style="left: 17.7224vw; animation-duration: 2.4825s; animation-delay: 1.19639s;"></div><div class="rain-drop" style="left: 58.9895vw; animation-duration: 3.91794s; animation-delay: 0.762505s;"></div><div class="rain-drop" style="left: 8.41888vw; animation-duration: 2.99296s; animation-delay: 3.38756s;"></div><div class="rain-drop" style="left: 44.9952vw; animation-duration: 3.68729s; animation-delay: 2.5491s;"></div><div class="rain-drop" style="left: 1.70554vw; animation-duration: 2.29522s; animation-delay: 2.32063s;"></div><div class="rain-drop" style="left: 58.713vw; animation-duration: 2.72672s; animation-delay: 4.83493s;"></div><div class="rain-drop" style="left: 54.1137vw; animation-duration: 2.87292s; animation-delay: 3.86396s;"></div><div class="rain-drop" style="left: 16.9571vw; animation-duration: 3.53372s; animation-delay: 2.99955s;"></div><div class="rain-drop" style="left: 24.3141vw; animation-duration: 2.93164s; animation-delay: 3.39302s;"></div><div class="rain-drop" style="left: 2.66549vw; animation-duration: 2.22808s; animation-delay: 4.05972s;"></div><div class="rain-drop" style="left: 70.1924vw; animation-duration: 3.57095s; animation-delay: 0.0573686s;"></div><div class="rain-drop" style="left: 7.90628vw; animation-duration: 3.55303s; animation-delay: 0.0596111s;"></div><div class="rain-drop" style="left: 47.7664vw; animation-duration: 2.13535s; animation-delay: 3.0293s;"></div><div class="rain-drop" style="left: 75.4306vw; animation-duration: 3.06017s; animation-delay: 0.705282s;"></div><div class="rain-drop" style="left: 7.52121vw; animation-duration: 3.63155s; animation-delay: 1.04624s;"></div><div class="rain-drop" style="left: 44.6841vw; animation-duration: 2.259s; animation-delay: 2.64061s;"></div><div class="rain-drop" style="left: 78.2817vw; animation-duration: 2.07682s; animation-delay: 4.23427s;"></div><div class="rain-drop" style="left: 77.7082vw; animation-duration: 3.78836s; animation-delay: 3.30725s;"></div><div class="rain-drop" style="left: 47.6677vw; animation-duration: 3.84651s; animation-delay: 2.50941s;"></div><div class="rain-drop" style="left: 90.8362vw; animation-duration: 2.72674s; animation-delay: 3.61925s;"></div><div class="rain-drop" style="left: 33.428vw; animation-duration: 3.69827s; animation-delay: 0.55888s;"></div><div class="rain-drop" style="left: 0.0982859vw; animation-duration: 1.88198s; animation-delay: 0.990103s;"></div><div class="rain-drop" style="left: 71.8701vw; animation-duration: 1.28434s; animation-delay: 0.64105s;"></div><div class="rain-drop" style="left: 37.5094vw; animation-duration: 1.04496s; animation-delay: 0.0860113s;"></div><div class="rain-drop" style="left: 42.5996vw; animation-duration: 1.06799s; animation-delay: 1.9824s;"></div><div class="rain-drop" style="left: 71.9865vw; animation-duration: 1.67715s; animation-delay: 1.88755s;"></div><div class="rain-drop" style="left: 82.1997vw; animation-duration: 1.20181s; animation-delay: 0.757094s;"></div><div class="rain-drop" style="left: 74.3509vw; animation-duration: 1.54358s; animation-delay: 1.96922s;"></div><div class="rain-drop" style="left: 73.9337vw; animation-duration: 1.02597s; animation-delay: 1.20519s;"></div><div class="rain-drop" style="left: 39.0128vw; animation-duration: 1.77611s; animation-delay: 0.865002s;"></div><div class="rain-drop" style="left: 57.9805vw; animation-duration: 1.05718s; animation-delay: 0.953243s;"></div><div class="rain-drop" style="left: 33.27vw; animation-duration: 1.22858s; animation-delay: 1.68471s;"></div><div class="rain-drop" style="left: 63.7747vw; animation-duration: 1.39906s; animation-delay: 0.375833s;"></div><div class="rain-drop" style="left: 77.4088vw; animation-duration: 1.52622s; animation-delay: 1.72585s;"></div><div class="rain-drop" style="left: 71.351vw; animation-duration: 1.02376s; animation-delay: 0.197406s;"></div><div class="rain-drop" style="left: 33.7959vw; animation-duration: 1.07176s; animation-delay: 0.807137s;"></div><div class="rain-drop" style="left: 5.26404vw; animation-duration: 1.56907s; animation-delay: 1.54142s;"></div><div class="rain-drop" style="left: 12.2021vw; animation-duration: 1.86307s; animation-delay: 0.239557s;"></div><div class="rain-drop" style="left: 20.9438vw; animation-duration: 1.59022s; animation-delay: 1.4985s;"></div><div class="rain-drop" style="left: 69.0897vw; animation-duration: 1.01959s; animation-delay: 0.111795s;"></div><div class="rain-drop" style="left: 38.4823vw; animation-duration: 1.56629s; animation-delay: 0.822023s;"></div><div class="rain-drop" style="left: 45.4025vw; animation-duration: 1.5071s; animation-delay: 0.421865s;"></div><div class="rain-drop" style="left: 45.5064vw; animation-duration: 1.03008s; animation-delay: 1.70271s;"></div><div class="rain-drop" style="left: 68.0212vw; animation-duration: 1.30478s; animation-delay: 1.21228s;"></div><div class="rain-drop" style="left: 64.4464vw; animation-duration: 1.9169s; animation-delay: 1.68575s;"></div><div class="rain-drop" style="left: 59.8287vw; animation-duration: 1.94789s; animation-delay: 1.42133s;"></div><div class="rain-drop" style="left: 2.84927vw; animation-duration: 1.40317s; animation-delay: 0.908937s;"></div><div class="rain-drop" style="left: 98.6115vw; animation-duration: 1.6074s; animation-delay: 1.01245s;"></div><div class="rain-drop" style="left: 45.849vw; animation-duration: 1.03606s; animation-delay: 1.51022s;"></div><div class="rain-drop" style="left: 88.518vw; animation-duration: 1.72248s; animation-delay: 1.72224s;"></div><div class="rain-drop" style="left: 50.0352vw; animation-duration: 1.77699s; animation-delay: 1.66775s;"></div><div class="rain-drop" style="left: 50.9204vw; animation-duration: 1.30172s; animation-delay: 0.274389s;"></div><div class="rain-drop" style="left: 33.3015vw; animation-duration: 1.71548s; animation-delay: 0.276717s;"></div><div class="rain-drop" style="left: 78.1831vw; animation-duration: 1.50406s; animation-delay: 1.73375s;"></div><div class="rain-drop" style="left: 25.991vw; animation-duration: 1.66777s; animation-delay: 0.65999s;"></div><div class="rain-drop" style="left: 86.1089vw; animation-duration: 1.2505s; animation-delay: 1.73094s;"></div><div class="rain-drop" style="left: 33.5843vw; animation-duration: 1.78556s; animation-delay: 1.97244s;"></div><div class="rain-drop" style="left: 51.0195vw; animation-duration: 1.60104s; animation-delay: 1.96821s;"></div><div class="rain-drop" style="left: 2.43534vw; animation-duration: 1.85502s; animation-delay: 0.0471837s;"></div><div class="rain-drop" style="left: 39.2154vw; animation-duration: 1.62021s; animation-delay: 1.67231s;"></div><div class="rain-drop" style="left: 37.4815vw; animation-duration: 1.60051s; animation-delay: 1.82848s;"></div><div class="rain-drop" style="left: 96.852vw; animation-duration: 1.42332s; animation-delay: 0.370516s;"></div><div class="rain-drop" style="left: 62.0437vw; animation-duration: 1.92886s; animation-delay: 1.75063s;"></div><div class="rain-drop" style="left: 99.9881vw; animation-duration: 1.54322s; animation-delay: 1.28789s;"></div><div class="rain-drop" style="left: 37.0706vw; animation-duration: 1.34186s; animation-delay: 0.690469s;"></div><div class="rain-drop" style="left: 39.3153vw; animation-duration: 1.58696s; animation-delay: 0.631683s;"></div><div class="rain-drop" style="left: 85.0193vw; animation-duration: 1.89548s; animation-delay: 0.764629s;"></div><div class="rain-drop" style="left: 96.3699vw; animation-duration: 1.4926s; animation-delay: 0.502229s;"></div><div class="rain-drop" style="left: 83.0046vw; animation-duration: 1.27828s; animation-delay: 0.0574933s;"></div><div class="rain-drop" style="left: 3.49807vw; animation-duration: 1.18259s; animation-delay: 0.569128s;"></div><div class="rain-drop" style="left: 76.3965vw; animation-duration: 1.83354s; animation-delay: 1.70717s;"></div><div class="rain-drop" style="left: 31.7251vw; animation-duration: 1.81479s; animation-delay: 1.13246s;"></div><div class="rain-drop" style="left: 6.42155vw; animation-duration: 1.78221s; animation-delay: 0.693038s;"></div><div class="rain-drop" style="left: 95.755vw; animation-duration: 1.47542s; animation-delay: 1.20318s;"></div><div class="rain-drop" style="left: 6.6344vw; animation-duration: 1.47561s; animation-delay: 1.54192s;"></div><div class="rain-drop" style="left: 70.6142vw; animation-duration: 1.41565s; animation-delay: 1.86917s;"></div><div class="rain-drop" style="left: 90.1967vw; animation-duration: 1.36103s; animation-delay: 1.66754s;"></div><div class="rain-drop" style="left: 22.0296vw; animation-duration: 1.07606s; animation-delay: 1.36866s;"></div><div class="rain-drop" style="left: 74.0752vw; animation-duration: 1.7894s; animation-delay: 1.59395s;"></div><div class="rain-drop" style="left: 18.2891vw; animation-duration: 1.62102s; animation-delay: 1.19853s;"></div><div class="rain-drop" style="left: 79.3253vw; animation-duration: 1.0846s; animation-delay: 0.610598s;"></div><div class="rain-drop" style="left: 27.2404vw; animation-duration: 1.62319s; animation-delay: 0.833268s;"></div><div class="rain-drop" style="left: 23.6703vw; animation-duration: 1.49612s; animation-delay: 0.40701s;"></div><div class="rain-drop" style="left: 65.2964vw; animation-duration: 1.08044s; animation-delay: 1.00902s;"></div><div class="rain-drop" style="left: 80.86vw; animation-duration: 1.96575s; animation-delay: 0.114717s;"></div><div class="rain-drop" style="left: 64.7129vw; animation-duration: 1.86209s; animation-delay: 1.44761s;"></div><div class="rain-drop" style="left: 9.99655vw; animation-duration: 1.32835s; animation-delay: 0.946341s;"></div><div class="rain-drop" style="left: 38.5102vw; animation-duration: 1.11477s; animation-delay: 0.689912s;"></div><div class="rain-drop" style="left: 19.7211vw; animation-duration: 1.89317s; animation-delay: 1.90111s;"></div><div class="rain-drop" style="left: 5.14428vw; animation-duration: 1.68584s; animation-delay: 1.83514s;"></div><div class="rain-drop" style="left: 67.0313vw; animation-duration: 1.41948s; animation-delay: 1.81559s;"></div><div class="rain-drop" style="left: 88.7269vw; animation-duration: 1.13477s; animation-delay: 0.943521s;"></div><div class="rain-drop" style="left: 4.14333vw; animation-duration: 1.98984s; animation-delay: 1.13795s;"></div><div class="rain-drop" style="left: 69.1444vw; animation-duration: 1.73105s; animation-delay: 1.29186s;"></div><div class="rain-drop" style="left: 21.7994vw; animation-duration: 1.00347s; animation-delay: 0.186638s;"></div><div class="rain-drop" style="left: 85.4423vw; animation-duration: 1.48516s; animation-delay: 0.639371s;"></div><div class="rain-drop" style="left: 77.7174vw; animation-duration: 1.49088s; animation-delay: 1.04764s;"></div><div class="rain-drop" style="left: 38.9024vw; animation-duration: 1.91365s; animation-delay: 1.1447s;"></div><div class="rain-drop" style="left: 58.1854vw; animation-duration: 1.33816s; animation-delay: 0.064976s;"></div><div class="rain-drop" style="left: 39.8189vw; animation-duration: 1.51851s; animation-delay: 1.09686s;"></div><div class="rain-drop" style="left: 38.3115vw; animation-duration: 1.68554s; animation-delay: 1.39891s;"></div><div class="rain-drop" style="left: 87.8199vw; animation-duration: 1.54731s; animation-delay: 0.507209s;"></div><div class="rain-drop" style="left: 2.76077vw; animation-duration: 1.852s; animation-delay: 1.81013s;"></div><div class="rain-drop" style="left: 60.8891vw; animation-duration: 1.44609s; animation-delay: 1.37052s;"></div><div class="rain-drop" style="left: 41.3376vw; animation-duration: 1.7994s; animation-delay: 0.178647s;"></div><div class="rain-drop" style="left: 13.0562vw; animation-duration: 1.05029s; animation-delay: 1.89314s;"></div><div class="rain-drop" style="left: 89.6705vw; animation-duration: 1.61967s; animation-delay: 1.55814s;"></div><div class="rain-drop" style="left: 68.4477vw; animation-duration: 1.3726s; animation-delay: 1.54096s;"></div><div class="rain-drop" style="left: 83.6804vw; animation-duration: 1.56045s; animation-delay: 0.567187s;"></div><div class="rain-drop" style="left: 29.0556vw; animation-duration: 1.03392s; animation-delay: 0.204318s;"></div><div class="rain-drop" style="left: 22.7102vw; animation-duration: 1.75678s; animation-delay: 0.504695s;"></div><div class="rain-drop" style="left: 1.43115vw; animation-duration: 1.42194s; animation-delay: 1.65722s;"></div><div class="rain-drop" style="left: 46.5622vw; animation-duration: 1.44639s; animation-delay: 0.147135s;"></div><div class="rain-drop" style="left: 50.3676vw; animation-duration: 1.94711s; animation-delay: 0.335434s;"></div><div class="rain-drop" style="left: 61.9756vw; animation-duration: 1.93007s; animation-delay: 1.38625s;"></div><div class="rain-drop" style="left: 17.518vw; animation-duration: 1.9691s; animation-delay: 1.00307s;"></div><div class="rain-drop" style="left: 28.5259vw; animation-duration: 1.17215s; animation-delay: 0.723235s;"></div><div class="rain-drop" style="left: 42.3289vw; animation-duration: 1.99362s; animation-delay: 1.59253s;"></div><div class="rain-drop" style="left: 63.2005vw; animation-duration: 1.82288s; animation-delay: 0.304969s;"></div><div class="rain-drop" style="left: 68.7563vw; animation-duration: 1.75738s; animation-delay: 1.59183s;"></div><div class="rain-drop" style="left: 3.9849vw; animation-duration: 1.89388s; animation-delay: 0.432947s;"></div><div class="rain-drop" style="left: 47.2744vw; animation-duration: 1.01925s; animation-delay: 0.137837s;"></div><div class="rain-drop" style="left: 72.9229vw; animation-duration: 1.35835s; animation-delay: 1.77931s;"></div><div class="rain-drop" style="left: 66.0347vw; animation-duration: 1.67682s; animation-delay: 1.58258s;"></div><div class="rain-drop" style="left: 16.1454vw; animation-duration: 1.1185s; animation-delay: 1.4752s;"></div><div class="rain-drop" style="left: 77.8695vw; animation-duration: 1.48221s; animation-delay: 0.886211s;"></div><div class="rain-drop" style="left: 11.6819vw; animation-duration: 1.50288s; animation-delay: 0.190279s;"></div><div class="rain-drop" style="left: 88.0238vw; animation-duration: 1.50891s; animation-delay: 0.580024s;"></div><div class="rain-drop" style="left: 48.319vw; animation-duration: 1.98084s; animation-delay: 0.664606s;"></div><div class="rain-drop" style="left: 47.3549vw; animation-duration: 1.21842s; animation-delay: 0.561557s;"></div><div class="rain-drop" style="left: 94.7573vw; animation-duration: 1.41201s; animation-delay: 0.195279s;"></div><div class="rain-drop" style="left: 22.419vw; animation-duration: 1.79888s; animation-delay: 1.13145s;"></div><div class="rain-drop" style="left: 99.8435vw; animation-duration: 1.59758s; animation-delay: 1.41196s;"></div><div class="rain-drop" style="left: 77.6812vw; animation-duration: 1.21349s; animation-delay: 1.98851s;"></div><div class="rain-drop" style="left: 3.88323vw; animation-duration: 1.63303s; animation-delay: 0.0915929s;"></div><div class="rain-drop" style="left: 88.036vw; animation-duration: 1.40375s; animation-delay: 1.39s;"></div><div class="rain-drop" style="left: 1.77099vw; animation-duration: 1.96735s; animation-delay: 1.69717s;"></div><div class="rain-drop" style="left: 2.39495vw; animation-duration: 1.2197s; animation-delay: 0.652432s;"></div><div class="rain-drop" style="left: 78.4548vw; animation-duration: 1.82641s; animation-delay: 0.179104s;"></div><div class="rain-drop" style="left: 42.1217vw; animation-duration: 1.67605s; animation-delay: 0.749336s;"></div><div class="rain-drop" style="left: 78.2623vw; animation-duration: 1.35346s; animation-delay: 1.39123s;"></div><div class="rain-drop" style="left: 73.1538vw; animation-duration: 1.239s; animation-delay: 0.702288s;"></div><div class="rain-drop" style="left: 30.8949vw; animation-duration: 1.61745s; animation-delay: 1.05171s;"></div><div class="rain-drop" style="left: 29.9014vw; animation-duration: 1.3247s; animation-delay: 1.84618s;"></div><div class="rain-drop" style="left: 97.746vw; animation-duration: 1.07849s; animation-delay: 0.704118s;"></div><div class="rain-drop" style="left: 27.5923vw; animation-duration: 1.86932s; animation-delay: 1.10404s;"></div><div class="rain-drop" style="left: 97.1546vw; animation-duration: 1.80634s; animation-delay: 0.957512s;"></div><div class="rain-drop" style="left: 95.3718vw; animation-duration: 1.98986s; animation-delay: 0.0693047s;"></div><div class="rain-drop" style="left: 72.1827vw; animation-duration: 1.78023s; animation-delay: 1.91071s;"></div><div class="rain-drop" style="left: 57.5329vw; animation-duration: 1.08691s; animation-delay: 0.416154s;"></div><div class="rain-drop" style="left: 64.3002vw; animation-duration: 1.6965s; animation-delay: 1.3233s;"></div><div class="rain-drop" style="left: 26.4002vw; animation-duration: 1.69962s; animation-delay: 1.30993s;"></div><div class="rain-drop" style="left: 86.0637vw; animation-duration: 1.51834s; animation-delay: 1.24536s;"></div><div class="rain-drop" style="left: 7.29593vw; animation-duration: 1.14063s; animation-delay: 0.159882s;"></div><div class="rain-drop" style="left: 55.5504vw; animation-duration: 1.92408s; animation-delay: 0.271649s;"></div><div class="rain-drop" style="left: 33.1968vw; animation-duration: 1.89365s; animation-delay: 1.53632s;"></div><div class="rain-drop" style="left: 69.4599vw; animation-duration: 1.78003s; animation-delay: 0.443914s;"></div><div class="rain-drop" style="left: 10.529vw; animation-duration: 1.92929s; animation-delay: 0.608014s;"></div><div class="rain-drop" style="left: 23.937vw; animation-duration: 1.02281s; animation-delay: 0.764784s;"></div><div class="rain-drop" style="left: 69.4271vw; animation-duration: 1.51489s; animation-delay: 0.120242s;"></div><div class="rain-drop" style="left: 75.5222vw; animation-duration: 1.53318s; animation-delay: 0.436266s;"></div><div class="rain-drop" style="left: 14.7533vw; animation-duration: 1.48526s; animation-delay: 1.37272s;"></div><div class="rain-drop" style="left: 40.7828vw; animation-duration: 1.31307s; animation-delay: 1.75251s;"></div><div class="rain-drop" style="left: 72.4264vw; animation-duration: 1.80049s; animation-delay: 1.65531s;"></div><div class="rain-drop" style="left: 85.3143vw; animation-duration: 1.11821s; animation-delay: 0.929096s;"></div><div class="rain-drop" style="left: 29.5763vw; animation-duration: 1.18357s; animation-delay: 1.47464s;"></div><div class="rain-drop" style="left: 33.075vw; animation-duration: 1.86328s; animation-delay: 0.1258s;"></div><div class="rain-drop" style="left: 14.0788vw; animation-duration: 1.01041s; animation-delay: 0.461742s;"></div><div class="rain-drop" style="left: 83.1564vw; animation-duration: 1.1588s; animation-delay: 0.220813s;"></div><div class="rain-drop" style="left: 85.6324vw; animation-duration: 1.92207s; animation-delay: 1.40401s;"></div><div class="rain-drop" style="left: 80.6582vw; animation-duration: 1.04768s; animation-delay: 1.42707s;"></div></div>
+
+	<div class="winter">
+		<div class="snow">
+			<h1 class="title-winter">Hello Winter</h1>
+		</div>
+	<div class="snow-flake" style="left: 27.015vw; animation-duration: 2.61139s; animation-delay: 0.126554s;"></div><div class="snow-flake" style="left: 6.34175vw; animation-duration: 2.91189s; animation-delay: 0.693324s;"></div><div class="snow-flake" style="left: 83.2115vw; animation-duration: 3.55271s; animation-delay: 4.05184s;"></div><div class="snow-flake" style="left: 94.4919vw; animation-duration: 2.077s; animation-delay: 1.4827s;"></div><div class="snow-flake" style="left: 89.475vw; animation-duration: 2.34909s; animation-delay: 2.1312s;"></div><div class="snow-flake" style="left: 41.0118vw; animation-duration: 2.44972s; animation-delay: 2.68156s;"></div><div class="snow-flake" style="left: 62.072vw; animation-duration: 2.95895s; animation-delay: 2.61377s;"></div><div class="snow-flake" style="left: 77.5373vw; animation-duration: 3.00599s; animation-delay: 0.918688s;"></div><div class="snow-flake" style="left: 45.9903vw; animation-duration: 3.10016s; animation-delay: 4.93515s;"></div><div class="snow-flake" style="left: 65.8951vw; animation-duration: 3.47244s; animation-delay: 2.41507s;"></div><div class="snow-flake" style="left: 57.0221vw; animation-duration: 2.44349s; animation-delay: 0.980242s;"></div><div class="snow-flake" style="left: 76.3621vw; animation-duration: 3.57515s; animation-delay: 4.99855s;"></div><div class="snow-flake" style="left: 45.2283vw; animation-duration: 2.68371s; animation-delay: 4.11468s;"></div><div class="snow-flake" style="left: 74.7577vw; animation-duration: 2.82815s; animation-delay: 1.223s;"></div><div class="snow-flake" style="left: 74.8876vw; animation-duration: 2.36107s; animation-delay: 3.59195s;"></div><div class="snow-flake" style="left: 73.1235vw; animation-duration: 3.96923s; animation-delay: 3.44929s;"></div><div class="snow-flake" style="left: 31.1799vw; animation-duration: 2.46509s; animation-delay: 2.37033s;"></div><div class="snow-flake" style="left: 99.936vw; animation-duration: 2.92122s; animation-delay: 3.09121s;"></div><div class="snow-flake" style="left: 96.6298vw; animation-duration: 2.47547s; animation-delay: 4.79228s;"></div><div class="snow-flake" style="left: 33.1777vw; animation-duration: 3.2591s; animation-delay: 1.91886s;"></div><div class="snow-flake" style="left: 63.1697vw; animation-duration: 3.02693s; animation-delay: 4.3065s;"></div><div class="snow-flake" style="left: 38.714vw; animation-duration: 2.29554s; animation-delay: 2.15639s;"></div><div class="snow-flake" style="left: 60.6301vw; animation-duration: 2.15s; animation-delay: 1.97879s;"></div><div class="snow-flake" style="left: 64.4404vw; animation-duration: 3.0075s; animation-delay: 1.70183s;"></div><div class="snow-flake" style="left: 11.1862vw; animation-duration: 3.75885s; animation-delay: 0.817245s;"></div><div class="snow-flake" style="left: 72.8407vw; animation-duration: 2.32668s; animation-delay: 3.87373s;"></div><div class="snow-flake" style="left: 27.5831vw; animation-duration: 2.76234s; animation-delay: 4.72354s;"></div><div class="snow-flake" style="left: 55.1188vw; animation-duration: 2.03554s; animation-delay: 4.8474s;"></div><div class="snow-flake" style="left: 31.8416vw; animation-duration: 3.82602s; animation-delay: 3.50157s;"></div><div class="snow-flake" style="left: 67.3609vw; animation-duration: 3.61922s; animation-delay: 1.81781s;"></div><div class="snow-flake" style="left: 40.8046vw; animation-duration: 2.77893s; animation-delay: 1.79461s;"></div><div class="snow-flake" style="left: 58.7684vw; animation-duration: 2.63214s; animation-delay: 4.22766s;"></div><div class="snow-flake" style="left: 53.5699vw; animation-duration: 3.44158s; animation-delay: 2.04783s;"></div><div class="snow-flake" style="left: 91.808vw; animation-duration: 3.05101s; animation-delay: 2.05748s;"></div><div class="snow-flake" style="left: 34.1462vw; animation-duration: 3.05668s; animation-delay: 2.61442s;"></div><div class="snow-flake" style="left: 49.5226vw; animation-duration: 2.36661s; animation-delay: 4.9478s;"></div><div class="snow-flake" style="left: 67.1524vw; animation-duration: 2.88721s; animation-delay: 1.55739s;"></div><div class="snow-flake" style="left: 39.539vw; animation-duration: 3.03797s; animation-delay: 2.39417s;"></div><div class="snow-flake" style="left: 59.805vw; animation-duration: 3.23128s; animation-delay: 1.03484s;"></div><div class="snow-flake" style="left: 47.3363vw; animation-duration: 3.08167s; animation-delay: 4.63672s;"></div><div class="snow-flake" style="left: 99.885vw; animation-duration: 3.6124s; animation-delay: 1.14789s;"></div><div class="snow-flake" style="left: 57.3852vw; animation-duration: 3.59922s; animation-delay: 0.788893s;"></div><div class="snow-flake" style="left: 34.8819vw; animation-duration: 2.07345s; animation-delay: 3.2891s;"></div><div class="snow-flake" style="left: 4.84603vw; animation-duration: 3.68332s; animation-delay: 3.73257s;"></div><div class="snow-flake" style="left: 95.2705vw; animation-duration: 2.54891s; animation-delay: 2.65182s;"></div><div class="snow-flake" style="left: 0.951752vw; animation-duration: 2.74413s; animation-delay: 0.248607s;"></div><div class="snow-flake" style="left: 17.5302vw; animation-duration: 3.91795s; animation-delay: 4.65008s;"></div><div class="snow-flake" style="left: 63.2549vw; animation-duration: 3.95032s; animation-delay: 0.312584s;"></div><div class="snow-flake" style="left: 24.2053vw; animation-duration: 3.1463s; animation-delay: 4.6958s;"></div><div class="snow-flake" style="left: 15.0671vw; animation-duration: 3.11366s; animation-delay: 3.16223s;"></div><div class="snow-flake" style="left: 9.19839vw; animation-duration: 2.67648s; animation-delay: 4.45288s;"></div><div class="snow-flake" style="left: 61.9513vw; animation-duration: 2.20795s; animation-delay: 4.29068s;"></div><div class="snow-flake" style="left: 21.3075vw; animation-duration: 2.75762s; animation-delay: 2.37866s;"></div><div class="snow-flake" style="left: 65.0643vw; animation-duration: 3.28554s; animation-delay: 1.09193s;"></div><div class="snow-flake" style="left: 8.22266vw; animation-duration: 3.11094s; animation-delay: 2.6847s;"></div><div class="snow-flake" style="left: 67.792vw; animation-duration: 3.63319s; animation-delay: 1.02269s;"></div><div class="snow-flake" style="left: 41.0807vw; animation-duration: 3.93302s; animation-delay: 3.25483s;"></div><div class="snow-flake" style="left: 29.4774vw; animation-duration: 2.46727s; animation-delay: 4.65983s;"></div><div class="snow-flake" style="left: 91.3412vw; animation-duration: 2.86686s; animation-delay: 4.22554s;"></div><div class="snow-flake" style="left: 85.1885vw; animation-duration: 3.61834s; animation-delay: 0.709187s;"></div><div class="snow-flake" style="left: 71.6198vw; animation-duration: 3.59426s; animation-delay: 0.302946s;"></div><div class="snow-flake" style="left: 58.8334vw; animation-duration: 2.22909s; animation-delay: 2.90826s;"></div><div class="snow-flake" style="left: 50.8887vw; animation-duration: 3.46786s; animation-delay: 3.76598s;"></div><div class="snow-flake" style="left: 20.7708vw; animation-duration: 3.71773s; animation-delay: 3.66935s;"></div><div class="snow-flake" style="left: 31.1528vw; animation-duration: 3.48044s; animation-delay: 2.68557s;"></div><div class="snow-flake" style="left: 57.2102vw; animation-duration: 2.10855s; animation-delay: 1.23129s;"></div><div class="snow-flake" style="left: 61.6976vw; animation-duration: 2.782s; animation-delay: 3.9916s;"></div><div class="snow-flake" style="left: 65.9718vw; animation-duration: 3.04404s; animation-delay: 1.29001s;"></div><div class="snow-flake" style="left: 19.5611vw; animation-duration: 2.64914s; animation-delay: 3.24477s;"></div><div class="snow-flake" style="left: 13.3135vw; animation-duration: 2.8474s; animation-delay: 0.369302s;"></div><div class="snow-flake" style="left: 46.461vw; animation-duration: 3.69004s; animation-delay: 1.67681s;"></div><div class="snow-flake" style="left: 48.3611vw; animation-duration: 2.82197s; animation-delay: 4.13183s;"></div><div class="snow-flake" style="left: 82.7483vw; animation-duration: 2.64876s; animation-delay: 0.824153s;"></div><div class="snow-flake" style="left: 48.4247vw; animation-duration: 2.37533s; animation-delay: 3.2946s;"></div><div class="snow-flake" style="left: 9.21285vw; animation-duration: 3.89872s; animation-delay: 1.14835s;"></div><div class="snow-flake" style="left: 59.7103vw; animation-duration: 3.88661s; animation-delay: 4.40522s;"></div><div class="snow-flake" style="left: 34.2138vw; animation-duration: 2.1525s; animation-delay: 0.716204s;"></div><div class="snow-flake" style="left: 2.89074vw; animation-duration: 2.61966s; animation-delay: 0.357219s;"></div><div class="snow-flake" style="left: 19.9372vw; animation-duration: 3.3754s; animation-delay: 0.836906s;"></div><div class="snow-flake" style="left: 73.1657vw; animation-duration: 3.25954s; animation-delay: 1.13425s;"></div><div class="snow-flake" style="left: 98.547vw; animation-duration: 3.17062s; animation-delay: 1.33817s;"></div><div class="snow-flake" style="left: 83.9642vw; animation-duration: 3.23434s; animation-delay: 2.15115s;"></div><div class="snow-flake" style="left: 80.9451vw; animation-duration: 3.54248s; animation-delay: 2.78271s;"></div><div class="snow-flake" style="left: 48.5588vw; animation-duration: 2.01366s; animation-delay: 0.900411s;"></div><div class="snow-flake" style="left: 67.6812vw; animation-duration: 3.09877s; animation-delay: 2.09352s;"></div><div class="snow-flake" style="left: 62.517vw; animation-duration: 2.92829s; animation-delay: 4.94352s;"></div><div class="snow-flake" style="left: 41.145vw; animation-duration: 2.00967s; animation-delay: 2.3872s;"></div><div class="snow-flake" style="left: 92.128vw; animation-duration: 2.22592s; animation-delay: 4.62029s;"></div><div class="snow-flake" style="left: 7.14449vw; animation-duration: 3.8985s; animation-delay: 0.38496s;"></div><div class="snow-flake" style="left: 83.6548vw; animation-duration: 3.04933s; animation-delay: 3.13291s;"></div><div class="snow-flake" style="left: 29.3771vw; animation-duration: 3.00984s; animation-delay: 0.130372s;"></div><div class="snow-flake" style="left: 15.1656vw; animation-duration: 2.41195s; animation-delay: 4.36194s;"></div><div class="snow-flake" style="left: 55.0638vw; animation-duration: 3.40766s; animation-delay: 4.45266s;"></div><div class="snow-flake" style="left: 78.0899vw; animation-duration: 3.24955s; animation-delay: 2.17742s;"></div><div class="snow-flake" style="left: 14.012vw; animation-duration: 3.03319s; animation-delay: 2.42453s;"></div><div class="snow-flake" style="left: 82.932vw; animation-duration: 3.85944s; animation-delay: 0.157416s;"></div><div class="snow-flake" style="left: 41.4433vw; animation-duration: 2.74462s; animation-delay: 0.576931s;"></div><div class="snow-flake" style="left: 88.2064vw; animation-duration: 3.26333s; animation-delay: 4.07684s;"></div><div class="snow-flake" style="left: 7.66875vw; animation-duration: 2.81261s; animation-delay: 1.92943s;"></div><div class="snow-flake" style="left: 53.2609vw; animation-duration: 3.65447s; animation-delay: 0.0558283s;"></div></div>
+</div>
+  
+    <script id="rendered-js">
+// Regen en sneeuw generator
+function createDrops(type, containerClass) {
+  const container = document.querySelector(containerClass);
+  for (let i = 0; i < 100; i++) {if (window.CP.shouldStopExecution(0)) break;
+    const drop = document.createElement("div");
+    drop.classList.add(type);
+    drop.style.left = Math.random() * 100 + "vw";
+    drop.style.animationDuration = Math.random() * 2 + 2 + "s";
+    drop.style.animationDelay = Math.random() * 5 + "s";
+    container.appendChild(drop);
+  }window.CP.exitedLoop(0);
+}
+
+// Voeg regen en sneeuw toe
+createDrops("rain-drop", ".fall");
+createDrops("snow-flake", ".winter");
+
+// Regen met variabele snelheden en startpunten
+function createRainDrops() {
+  const container = document.querySelector(".fall");
+  for (let i = 0; i < 150; i++) {if (window.CP.shouldStopExecution(1)) break;
+    const drop = document.createElement("div");
+    drop.classList.add("rain-drop");
+    drop.style.left = Math.random() * 100 + "vw";
+    drop.style.animationDuration = Math.random() * 1 + 1 + "s"; // Tussen 1 en 2 seconden
+    drop.style.animationDelay = Math.random() * 2 + "s"; // Willekeurige vertraging
+    container.appendChild(drop);
+  }window.CP.exitedLoop(1);
+}
+
+createRainDrops();
+//
+  </script>
+</body></html>
